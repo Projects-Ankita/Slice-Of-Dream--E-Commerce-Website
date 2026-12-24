@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;600&display=swap');
+
+body{
+    background: #c83575;
+}
+
+section{
+    padding:5rem;
+}
+
+.heading{
+    background: url("heading-bg.jpg") no-repeat;
+    background-size:cover;
+    background-position: center;
+    padding: 6rem 13rem;
+}
+
+.heading h1{
+    color: #fff;
+    font-size: 7rem;
+    font-family: 'Niconne';
+    font-weight: 400;
+    word-spacing: 3px;
+    letter-spacing: 1px;
+}
+ 
+.contact form{
+    padding:2rem;
+    text-align: center;
+    background-color: #ddd;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.5);
+    border-radius: .5rem;
+    max-width: 50rem;
+    margin:0 auto;
+ }
+ 
+ .contact form h3{
+    margin-bottom: 1rem;
+    text-transform: capitalize;
+    font-size: 2.5rem;
+    color:black;
+ }
+ 
+ .contact form .box{
+    margin:1rem 0;
+    width: 100%;
+    background-color: whitesmoke;
+    padding:1.4rem;
+    font-size: 1.8rem;
+    color:black;
+    border-radius: .5rem;
+    text-transform: none;
+ }
+ 
+ .contact form textarea{
+    height: 15rem;
+    resize: none;
+    text-transform: none;
+ }
+
+ .btn{
+   display: block;
+   width: 100%;
+   margin-top: 1rem;
+   border-radius: .5rem;
+   padding:1rem 3rem;
+   font-size: 1.7rem;
+   text-transform: capitalize;
+   color:white;
+   cursor: pointer;
+   text-align: center;
+   background-color: #921b6c;
+}
+
+.btn:hover{
+   background-color: #983579;
+}
+
+.swal-modal{
+    height: 250px;
+    width: 350px;
+}
+
+.swal-title{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    padding: 0rem;
+}
+
+.swal-footer{
+    margin: 0rem;
+    padding: 0 2rem;
+
+}
+
+.swal-button{
+    background-color: rgb(0, 110, 255);
+    border: none;
+}
+
+@media (max-width: 780px){
+    .heading h1{
+        font-size: 5rem;
+        font-weight: 400;
+        word-spacing: 3px;
+        letter-spacing: 1px;
+    }
+
+    .heading{
+        padding: 5rem 10rem;
+    }
+
+    .swal-modal{
+        height: 240px;
+        width: 320px;
+    }
+    
+    .swal-title{
+        font-size: 1.8rem;
+        margin-bottom: 0.7rem;
+        padding: 0rem;
+    }
+}
+
+@media (max-width: 585px){
+    .heading{
+        padding: 5rem 4rem;
+    }
+    .swal-modal{
+        height: 240px;
+        width: 320px;
+
+    }
+}
+
+@media (max-width: 385px){
+    .swal-modal{
+        height: 220px;
+        width: 220px;
+    }
+    .swal-button{
+        font-size: 2rem;
+        padding: 1rem 2rem;
+    }
+}
