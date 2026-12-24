@@ -1,0 +1,1 @@
+Developed a responsive online cake ordering website using HTML, CSS, javascript and PHP. Implemented user authentication, product browsing, cart management and order placement, integrated payment workflow and admin order verification
